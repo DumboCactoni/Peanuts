@@ -26,7 +26,7 @@ review oscillations
 - [x] 5
 - [x] 6
 - [x] 7
-- [ ] 8
+- [x] 8
 - [ ] 9
 - [ ] 10
 - [ ] 11
@@ -34,6 +34,7 @@ review oscillations
 - [ ] 13
 - [ ] 14
 - [ ] 4.367810
+- [ ] 5.89, 6.056789, 7.567, 8.6789, 9.0
 #### 200 confusing
 - [ ] kinematics dynamics dimensional analysis
 - [x] gravitation mech
@@ -47,7 +48,7 @@ review oscillations
 - [x] kinematics dynamics dimensional analysis
 - [ ] gravitation mech recheck
 - [ ] collisions rigid bodies
-- [ ] elasticity ropes
+- [ ] statics ropes
 - [ ] liquids surface tension
 - [ ] kinematics da
 - [ ] dynamics 17 19 6 27 39 40 45
@@ -99,10 +100,10 @@ counting and prob
 
 ## Astronomy
 exoplanets, population stars, do books?
-- [ ] 2019
-- [ ] 2020
+- [x] 2019
+- [x] 2020
 - [ ] 2021
-- [ ] 2022
+- [x] 2022
 - [ ] 2023
 - [ ] 2024
 - [ ] 2025
@@ -115,6 +116,7 @@ exoplanets, population stars, do books?
 - [ ] 2024
 - [ ] 2025
 - [ ] 2026
+- [ ] 19.9, 20.8
 #### salvati only exercise
 - [ ] 1
 - [ ] 2
@@ -144,26 +146,26 @@ exoplanets, population stars, do books?
 - [ ] 7.12345,5.19,4.4
 
 #### book 1
-- [ ] 1
-- [ ] 2
-- [ ] 3
-- [ ] 4
-- [ ] 5
-- [ ] 6
-- [ ] 7
-- [ ] 8
-- [ ] 9
-- [ ] 10
-- [ ] 11
-- [ ] 12
-- [ ] 13
-- [ ] 14
-- [ ] 15
-- [ ] 16
-- [ ] 17
-- [ ] 18
-- [ ] 19
-- [ ] 20
+- [x] 1
+- [x] 2
+- [x] 3
+- [x] 4
+- [x] 5
+- [x] 6
+- [x] 7
+- [x] 8
+- [x] 9
+- [x] 10
+- [x] 11
+- [x] 12
+- [x] 13
+- [x] 14
+- [x] 15
+- [x] 16
+- [x] 17
+- [x] 18
+- [x] 19
+- [x] 20
 - [ ] 21
 - [ ] 22
 - [ ] 23
@@ -179,10 +181,10 @@ exoplanets, population stars, do books?
 - [ ] 33
 - [ ] 34
 - [ ] 35
-- [ ] 36
-- [ ] 37
-- [ ] 38
-- [ ] 39
+- [x] 36
+- [x] 37
+- [x] 38
+- [x] 39
 - [ ] 40
 - [ ] 41
 - [ ] 42
@@ -287,7 +289,7 @@ exoplanets, population stars, do books?
 https://codeforces.com/problemset?order=BY_RATING_ASC&tags=1600-
 november amc; january usaco; february usaaao f=ma
 must do 8 cf a week, 130 problems
-10 problems 1600, 30 1700 oct, 30 1800 nov, 30 1900 dec, 30 2000 jan, 30 2100 feb, pray for plat qual. 
+10 problems 1600, 30 1700 oct, 30 1700 nov, 30 1800 dec, 30 1900 jan, 30 2000 feb
 final stages cannot prioritize either must lock both
 
 sept2 300 confusing 1
@@ -300,15 +302,15 @@ oct4 amc and aime
 nov1 amc and aime and 300 confusing 1
 nov2 astro 
 
-1800: 9/30, 
+nov: 16/30; dec: /20, /20; jan: /30; feb: /30
 1- 300 creative 5,6,7,8
-2- 200 more puzzling 2,3,4,5 mech 10,1,3,4, indian 10
-3- 300 creative 9, 10,11,12,13,14
+2- 200 more puzzling 2,3,4,5 
+3- 300 creative 9,10,11,12,13,14
 4- krotov 2,3,4,5,6
 5- finish esp 200
-6mechanics 
-7 mechanics
-8 indian
+6- mech 10,1,3,4,5
+7- mech 6,7,8,9, indian 10,7
+8- indian 2,3,4,5,6
 
 1- book1 1,2,3,4,5
 2- book2 1,2,3,4,5
@@ -329,18 +331,18 @@ nov2 astro
 4- 2022-2026
 
 nov3 physics1, paper1
-nov4 astro1, , paper1
+nov4 astro1, paper1
 
 dec1 physics2, paper2
 dec2 math
 
-dec3 astro3, astro2, paper2
+dec3 astro2, astro3, paper2
 dec4 physics3, physics4, paper3
 jan1 astro4, astro5, paper3
 
 jan2 math
 jan3 physics5, paper4
-jan4 astro6, paper4
+jan4 astro4, paper4
 feb1 last one
 
 

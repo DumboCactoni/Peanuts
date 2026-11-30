@@ -1,4 +1,3 @@
-import sys
 from collections import defaultdict
 #sys.stdin = open("main.in","r")
 num=int(input()); costs = [0]+[int(i) for i in input().split()]
@@ -13,7 +12,7 @@ for origin in range(1,num+1):
         visited.add(origin); stack=[origin]
         while stack:
             curr=stack.pop()
-            while dict[curr]:
+            while dict[cur                            
                 val = dict[curr].pop(); stack.append(curr)
                 if val not in visited: 
                     visited.add(val); curr=val

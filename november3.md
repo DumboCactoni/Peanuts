@@ -1,13 +1,9 @@
-- [ ] distance in tree
 - [ ] passport application
 - [ ] journalling
 
-- [x] carousel **
+- [ ] carousel **
 - [x] maximum white subtree 
-- [ ] pashmak and parmida **
-- [ ] little elephant and array *
-- [ ] stoned game **
-- [ ] kefa and dishes **
+
 
 # f=ma
 - [ ] 2016 1
@@ -52,9 +48,9 @@
 - [x] 79
 - [x] 80
 ## 7.5
-- [ ] 72
-- [ ] 73
-- [ ] 74
+- [x] 72
+- [x] 73
+- [x] 74
 - [ ] 75
 - [ ] 76
 - [ ] 77
@@ -76,6 +72,8 @@
 4h 600
 4.5h 700
 3.5h 
+
+i have failed you
 
 
 youth symphonies playing mahler new jersey
