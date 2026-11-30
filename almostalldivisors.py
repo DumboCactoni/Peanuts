@@ -13,5 +13,3 @@ for i in range(len(a)):
         sortedinput=set(sortedinput); factorslist=set(factorslist)
         if factorslist==sortedinput: print(target)
         else: print(-1)
-
-

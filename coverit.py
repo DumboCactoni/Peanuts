@@ -20,8 +20,8 @@ for i in range(int(input())):
     else: 
         print(vertices-len(ones))
         zeros=[j for j in range(1,vertices+1) if color[j]==0]
-        print(" ".join([str(j) for j in zeros]))        
-
+        print(" ".join([str(j) for j in zeros]))   
+        
 
 
 
