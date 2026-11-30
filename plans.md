@@ -306,6 +306,9 @@ nov2 astro
 3- 300 creative 9, 10,11,12,13,14
 4- krotov 2,3,4,5,6
 5- finish esp 200
+6mechanics 
+7 mechanics
+8 indian
 
 1- book1 1,2,3,4,5
 2- book2 1,2,3,4,5
@@ -313,6 +316,7 @@ nov2 astro
 4- book3 1,2,3,4,5
 5- salvati 7,8,9,10,11,12,13
 6- finish esp ioaa
+
 
 1- 2016-2017 f=ma
 2- 2018-2020
@@ -325,18 +329,18 @@ nov2 astro
 4- 2022-2026
 
 nov3 physics1, paper1
-nov4 astro1, astro2, paper1
+nov4 astro1, , paper1
 
 dec1 physics2, paper2
 dec2 math
 
-dec3 astro3, astro4, paper2
+dec3 astro3, astro2, paper2
 dec4 physics3, physics4, paper3
-jan1 astro5, astro6, paper3
+jan1 astro4, astro5, paper3
 
 jan2 math
 jan3 physics5, paper4
-jan4 astro, paper4
+jan4 astro6, paper4
 feb1 last one
 
 

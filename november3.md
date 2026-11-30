@@ -73,6 +73,9 @@
 - [ ] 90
 
 # bohemian
+4h 600
+4.5h 700
+3.5h 
 
 
 youth symphonies playing mahler new jersey
