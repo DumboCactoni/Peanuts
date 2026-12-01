@@ -319,6 +319,7 @@ nov: 16/30; dec: /20, /20; jan: /30; feb: /30
 5- salvati 7,8,9,10,11,12,13
 6- finish esp ioaa
 
+
 1- 2016-2017 f=ma
 2- 2018-2020
 3- 2021-2023
@@ -337,7 +338,7 @@ dec2 math
 
 dec3 astro2, astro3, paper2
 dec4 physics3, physics4, paper3
-jan1 astro5, astro6, paper3
+jan1 astro4, astro5, paper3
 
 jan2 math
 jan3 physics5, paper4

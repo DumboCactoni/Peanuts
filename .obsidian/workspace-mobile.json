@@ -232,7 +232,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "november1.md",
+            "file": "plans.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -259,6 +259,9 @@
   "lastOpenFiles": [
     "plans.md",
     "november3.md",
+    "image.png",
+    "carousel.py",
+    "pashmakparmida.py",
     "november2.md",
     "november1.md",
     "tabledecorations.py",
@@ -280,9 +283,7 @@
     "checkposts.py",
     "greggraph.py",
     "prisms/Schedule.md",
-    "parsastree.py",
     "old/Master.md",
-    "hardproblem.py",
     "Notes.md",
     "drafting.md",
     "August 1.md",
@@ -291,7 +292,6 @@
     "dailynotes/2026-07-31.md",
     "dailynotes/2026-07-30.md",
     "2026-07-30.md",
-    "26 May-August.md",
-    "Master.md"
+    "26 May-August.md"
   ]
 }

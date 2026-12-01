@@ -69,6 +69,9 @@
 - [ ] 90
 
 # bohemian
+4h 600
+4.5h 700
+3.5h 
 
 i have failed you
 
