@@ -1,3 +1,8 @@
+# notes
+how were so many discoveries attributed to so few great men in early physics/science its always the same few eg euler newton especailly
+how do colleges weigh college courses
+i need to lock in iypt and the big baoster
+
 # mech and waves
 ## 10
 - [ ] 1
@@ -7,8 +12,8 @@
 - [ ] 5
 - [ ] 6
 - [ ] 7
-- [ ] 8
-- [ ] 9
+- [x] 8
+- [x] 9
 - [ ] 10
 - [ ] 11
 - [ ] 12
@@ -147,32 +152,19 @@
 
 # papers
 - [x] 1 minimizing sum
-- [ ] 2 neutral tonality
-- [ ] 3
-- [ ] 4
-- [ ] 5
-- [ ] 6
-- [ ] 7
-- [ ] 8
-- [ ] 9
-- [ ] 10
-
-- [ ] 2018 f=ma
-- [ ] 1
-- [ ] 2
-- [ ] 3
-- [ ] 2019 f=ma
-- [ ] 1
-- [ ] 2
-- [ ] 3
-- [ ] 2020 f=ma
-- [ ] 1
-- [ ] 2
-- [ ] 3
+- [x] 2 neutral tonality
+- [x] 3 pipeline
+- [x] 4 monsters and spells
+- [x] 5 maximum mod equality
+- [x] 6 close tuples hard
+- [ ] 7 swap dilemma
+- [ ] 8 equivalent strings
+- [ ] 9 long legs
+- [ ] 10 easy three blocks
 # 200 more confusing
 ## gravitation mech
-- [ ] 28*
-- [ ] 29**
+- [x] 28*
+- [x] 29**
 - [ ] 30
 - [ ] 31
 - [ ] 32
@@ -205,51 +197,47 @@
 - [ ] 35**
 - [ ] 36**
 - [ ] 42*
-- [ ] 43
+- [x] 43
 - [ ] 44**
 - [ ] 45*
 - [ ] 52
 - [ ] 196*
 
 - [ ] 38**
-- [ ] 46
-- [ ] 47*
-- [ ] 48*
-- [ ] 49
-- [ ] 50**
-- [ ] 51*
-- [ ] 52
-- [ ] 53*
-- [ ] 54**
-- [ ] 55**
-- [ ] 56*
-- [ ] 57**
+- [x] 46
+- [x] 47*
+- [ ] 48* lag
+- [x] 49 lag
+- [x] 50** 
+- [x] 51* 
+- [x] 52
+- [x] 53*
+- [x] 54**
+- [x] 55**
+- [x] 56*
+- [x] 57**
 
 ## elasticity
 - [ ] 24*
-- [ ] 58
-- [ ] 59*
-- [ ] 60*
-- [ ] 61**
-- [ ] 62**
-- [ ] 63*
-- [ ] 64*
+- [x] 58
+- [x] 59*
+- [x] 60*
+- [x] 61**
+- [x] 62**
+- [x] 63*
+- [x] 64*
 - [ ] 65*
 - [ ] 66
 - [ ] 67**
 
 ## statics ropes
 - [ ] 68*
-- [ ] 69
+- [x] 69
 - [ ] 70
 - [ ] 71
 - [ ] 72
 - [ ] 73
 - [ ] 74**
-- [ ] 76*
-- [ ] 78**
-- [ ] 79*
-- [ ] 80*
 
 - [ ] 75
 - [ ] 76*
@@ -277,7 +265,7 @@
 
 - [ ] 67**
 - [ ] 91*
-- [ ] 94*
+- [x] 94*
 - [ ] 96
 - [ ] 97*
 - [ ] 98*
