@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "december1.md",
+                "file": "plans.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "december1"
+              "title": "plans"
             }
           }
         ],
@@ -257,6 +257,8 @@
   },
   "active": "eb45f62351784593",
   "lastOpenFiles": [
+    "october5.md",
+    "december1.md",
     "november3.md",
     "plans.md",
     "image.png",
@@ -270,7 +272,6 @@
     "researchequations.md",
     "sportsfestival.py",
     "multiplicationtable.py",
-    "october5.md",
     "october2.md",
     "october1.md",
     "october3.md",
