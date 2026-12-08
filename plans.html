@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>Physics</title>
+            <style>
+/* From extension vscode.github */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+.vscode-dark img[src$=\#gh-light-mode-only],
+.vscode-light img[src$=\#gh-dark-mode-only],
+.vscode-high-contrast:not(.vscode-high-contrast-light) img[src$=\#gh-light-mode-only],
+.vscode-high-contrast-light img[src$=\#gh-dark-mode-only] {
+	display: none;
+}
+
+</style>
+            
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/highlight.css">
+<style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+        </style>
+        <style>
+.task-list-item {
+    list-style-type: none;
+}
+
+.task-list-item-checkbox {
+    margin-left: -20px;
+    vertical-align: middle;
+    pointer-events: none;
+}
+</style>
+<style>
+:root {
+  --color-note: #0969da;
+  --color-tip: #1a7f37;
+  --color-warning: #9a6700;
+  --color-severe: #bc4c00;
+  --color-caution: #d1242f;
+  --color-important: #8250df;
+}
+
+</style>
+<style>
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-note: #2f81f7;
+    --color-tip: #3fb950;
+    --color-warning: #d29922;
+    --color-severe: #db6d28;
+    --color-caution: #f85149;
+    --color-important: #a371f7;
+  }
+}
+
+</style>
+<style>
+.markdown-alert {
+  padding: 0.5rem 1rem;
+  margin-bottom: 16px;
+  color: inherit;
+  border-left: .25em solid #888;
+}
+
+.markdown-alert>:first-child {
+  margin-top: 0
+}
+
+.markdown-alert>:last-child {
+  margin-bottom: 0
+}
+
+.markdown-alert .markdown-alert-title {
+  display: flex;
+  font-weight: 500;
+  align-items: center;
+  line-height: 1
+}
+
+.markdown-alert .markdown-alert-title .octicon {
+  margin-right: 0.5rem;
+  display: inline-block;
+  overflow: visible !important;
+  vertical-align: text-bottom;
+  fill: currentColor;
+}
+
+.markdown-alert.markdown-alert-note {
+  border-left-color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-note .markdown-alert-title {
+  color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-important {
+  border-left-color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-important .markdown-alert-title {
+  color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-warning {
+  border-left-color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-warning .markdown-alert-title {
+  color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-tip {
+  border-left-color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-tip .markdown-alert-title {
+  color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-caution {
+  border-left-color: var(--color-caution);
+}
+
+.markdown-alert.markdown-alert-caution .markdown-alert-title {
+  color: var(--color-caution);
+}
+
+</style>
+        
+        </head>
+        <body class="vscode-body vscode-light">
+            <span id="markdown-mermaid" aria-hidden="true" data-config="{&quot;darkModeTheme&quot;:&quot;vscode&quot;,&quot;lightModeTheme&quot;:&quot;vscode&quot;,&quot;maxTextSize&quot;:50000,&quot;clickDrag&quot;:&quot;alt&quot;,&quot;showControls&quot;:&quot;onHoverOrFocus&quot;,&quot;resizable&quot;:true,&quot;maxHeight&quot;:&quot;&quot;}"></span>
+				<h2 id="physics">Physics</h2>
+<p>Coriolis effect
+review oscillations</p>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2021</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2022</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2023</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2024</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2025</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2026</li>
+</ul>
+<h4 id="krotov">krotov</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 25,45</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 45,70</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 70,95</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 95,116</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 1-25</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 25-46</li>
+</ul>
+<h4 id="creative-300">creative 300</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 2</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 4</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 6</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 7</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 8</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 9</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 10</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 11</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 12</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 13</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 14</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 4.367810</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 5.89, 6.056789, 7.567, 8.6789, 9.0</li>
+</ul>
+<h4 id="200-confusing">200 confusing</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> kinematics dynamics dimensional analysis</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> gravitation mech</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> collisions rigid bodies</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> elasticity ropes</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> liquids surface tension</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> collisions rigid bodies quickie</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 32,88,95,111,112,116,32,107; 9,10,11,14,26,69,4,67106,76; 29,62,63143,199</li>
+</ul>
+<h4 id="200-more-confusing">200 more confusing</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> kinematics dynamics dimensional analysis</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> gravitation mech recheck</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> collisions rigid bodies</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> elasticity</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> statics ropes</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> liquids surface tension</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> kinematics da</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> dynamics 17 19 6 27 39 40 45</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> rigid 38,48; collisions 35,36,42,44,45,52</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> elasticity 24,65,66,67,68; ropes 76,77,78,79,80,81,82,83</li>
+</ul>
+<h4 id="mech-and-waves">mech and waves</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 1</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 4</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 6</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 7</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 8</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 9</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 10</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 11</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 10.1257,14,15,16,17,18,19,20, 5.123456789,19,20</li>
+</ul>
+<h4 id="indian">indian</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 1</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 4</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 6</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 7</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 10</li>
+</ul>
+<h2 id="math">Math</h2>
+<p>trig identities</p>
+<h4 id="number-theory">number theory</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 1</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 2</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 4</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 4.2.6,7, 3.3, chap 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 1,2 review</li>
+</ul>
+<h4 id="evan-chen">Evan Chen</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 1</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 2</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 4</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 2,1.45-50 prob</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 3 prob</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2.2832, 3.202129, 2019ab13
+counting and prob</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 4</li>
+</ul>
+<h2 id="astronomy">Astronomy</h2>
+<p>exoplanets, population stars, do books?</p>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 2019</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 2020</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2021</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 2022</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2023</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2024</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2025</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2026</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2019</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2020</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2021</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2022</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2023</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2024</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2025</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2026</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 19.9, 20.8</li>
+</ul>
+<h4 id="salvati-only-exercise">salvati only exercise</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 1</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 4</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 6</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 7</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 8</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 9</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 10</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 11</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 12</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 13</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> Time system 7,1</li>
+</ul>
+<h4 id="ioaa">IOAA</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 1</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 4</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 6</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 7</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 8</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 9</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 10</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 7.12345,5.19,4.4</li>
+</ul>
+<h4 id="book-1">book 1</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 1</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 2</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 4</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 6</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 7</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 8</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 9</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 10</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 11</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 12</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 13</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 14</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 15</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 16</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 17</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 18</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 19</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 20</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 21</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 22</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 23</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 24</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 25</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 26</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 27</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 28</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 29</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 30</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 31</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 32</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 33</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 34</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 35</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 36</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 37</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 38</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 39</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 40</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 41</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 42</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 43</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 44</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 45</li>
+</ul>
+<h4 id="book-2">book 2</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 1</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 4</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 6</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 7</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 8</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 9</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 10</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 11</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 12</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 13</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 14</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 15</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 16</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 17</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 18</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 19</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 20</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 21</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 22</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 23</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 24</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 25</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 26</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 27</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 28</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 29</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 30</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 31</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 32</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 33</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 34</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 35</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 36</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 37</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 38</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 39</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 40</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 41</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 42</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 43</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 44</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 45</li>
+</ul>
+<h4 id="book-3">book 3</h4>
+<ul class="contains-task-list">
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 1</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 2</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 3</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 4</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 5</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 6</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 7</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 8</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 9</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 10</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 11</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 12</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 13</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 14</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 15</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 16</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 17</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 18</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 19</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 20</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 21</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 22</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 23</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 24</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 25</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 26</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 27</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 28</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 29</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 30</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 31</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 32</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 33</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 34</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 35</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 36</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 37</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 38</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 39</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 40</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 41</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 42</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 43</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 44</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 45</li>
+</ul>
+<h2 id="calendar">calendar</h2>
+<p><a href="https://codeforces.com/problemset?order=BY_RATING_ASC&amp;tags=1600-">https://codeforces.com/problemset?order=BY_RATING_ASC&amp;tags=1600-</a>
+november amc; january usaco; february usaaao f=ma
+must do 8 cf a week, 130 problems
+10 problems 1600, 30 1700 oct, 30 1700 nov, 30 1800 dec, 30 1900 jan, 30 2000 feb
+final stages cannot prioritize either must lock both</p>
+<p>sept2 300 confusing 1
+[[<a href="http://september3.html">september3.md</a>]] aime intensive
+[[september4]] evan chen 1
+[[october1]] 200 puzzling
+[[october2]] number theory
+oct3 Evan Chen 2
+oct4 amc and aime
+nov1 amc and aime and 300 confusing 1
+nov2 astro</p>
+<p>nov: 16/30; dec: 6/20, /20; jan: /30; feb: /30
+1- 300 creative 5,6,7,8
+2- 200 more puzzling 2,3,4,5
+3- 300 creative 9,10,11,12,13,14
+4- krotov 2,3,4,5,6
+5- finish esp 200
+6- mech 10,1,3,4,5
+7- mech 6,7,8,9,11,12
+8- indian 2,3,4,5,6,7,10</p>
+<p>1- book1 1,2,3,4,5
+2- book2 1,2,3,4,5
+3- salvati 1,2,3,4,5,6
+4- book3 1,2,3,4,5
+5- salvati 7,8,9,10,11,12,13
+6- finish esp ioaa</p>
+<p>1- 2016-2017 f=ma
+2- 2018-2020
+3- 2021-2023
+4- 2024-2026</p>
+<p>1- 2019-2022 nac
+2- 2023-2026
+3- 2019-2021 usaaao
+4- 2022-2026</p>
+<p>nov3 physics1, paper1
+nov4 astro1, paper1</p>
+<p>dec1 physics2, physics6, paper2
+dec2 math, physics7, physics6
+dec3 physics8, astro4</p>
+<p>dec4 astro2, astro3, paper2
+dec5 physics3, physics4, paper3
+jan1 astro4, astro5, paper3</p>
+<p>jan2 math
+jan3 physics5, paper4
+jan4 astro4, paper4
+feb1 last one</p>
+
+            
+            
+        </body>
+        </html>

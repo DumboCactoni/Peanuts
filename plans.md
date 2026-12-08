@@ -1,11 +1,6 @@
 ## Physics
 Coriolis effect
 review oscillations
-- [ ] 2016
-- [ ] 2017
-- [ ] 2018
-- [ ] 2019
-- [ ] 2020
 - [ ] 2021
 - [ ] 2022
 - [ ] 2023
@@ -47,23 +42,28 @@ review oscillations
 #### 200 more confusing
 - [x] kinematics dynamics dimensional analysis
 - [ ] gravitation mech recheck
-- [ ] collisions rigid bodies
-- [ ] statics ropes
+- [x] collisions rigid bodies
+- [x] elasticity
+- [x] statics ropes
 - [ ] liquids surface tension
 - [ ] kinematics da
 - [ ] dynamics 17 19 6 27 39 40 45
+- [ ] rigid 38,48; collisions 35,36,42,44,45,52
+- [ ] elasticity 24,65,66,67,68; ropes 76,77,78,79,80,81,82,83
 
 #### mech and waves
 - [ ] 1
 - [ ] 3
 - [ ] 4
-- [ ] 5
+- [x] 5
 - [ ] 6
 - [ ] 7
 - [ ] 8
 - [ ] 9
-- [ ] 10
+- [x] 10
 - [ ] 11
+- [ ] 12
+- [ ] 10.1257,14,15,16,17,18,19,20, 5.123456789,19,20
 
 #### indian
 - [ ] 1
@@ -302,15 +302,15 @@ oct4 amc and aime
 nov1 amc and aime and 300 confusing 1
 nov2 astro 
 
-nov: 16/30; dec: /20, /20; jan: /30; feb: /30
+nov: 16/30; dec: 6/20, /20; jan: /30; feb: /30
 1- 300 creative 5,6,7,8
 2- 200 more puzzling 2,3,4,5 
 3- 300 creative 9,10,11,12,13,14
 4- krotov 2,3,4,5,6
 5- finish esp 200
 6- mech 10,1,3,4,5
-7- mech 6,7,8,9, indian 10,7
-8- indian 2,3,4,5,6
+7- mech 6,7,8,9,11,12 
+8- indian 2,3,4,5,6,7,10
 
 1- book1 1,2,3,4,5
 2- book2 1,2,3,4,5
@@ -333,11 +333,12 @@ nov: 16/30; dec: /20, /20; jan: /30; feb: /30
 nov3 physics1, paper1
 nov4 astro1, paper1
 
-dec1 physics2, paper2
-dec2 math
+dec1 physics2, physics6, paper2
+dec2 math, physics7, physics6
+dec3 physics8, astro4
 
-dec3 astro2, astro3, paper2
-dec4 physics3, physics4, paper3
+dec4 astro2, astro3, paper2
+dec5 physics3, physics4, paper3
 jan1 astro4, astro5, paper3
 
 jan2 math
