@@ -49,8 +49,5 @@ def factors(num):
     return factors
 # fr(x).limit_denominator()
 
-
-ans = [0,0]
-ans[0] = 0.1**3.5*1e9
-ans[1] = 10**3.5*1e9
+ans=[frac(3*sqrt(3)*pi, 32)]
 print([f"{i:.3e}" for i in ans])
