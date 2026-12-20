@@ -17,6 +17,113 @@
 	display: none;
 }
 
+/* From extension foam.foam-vscode */
+.foam-placeholder-link {
+  color: var(--vscode-editorWarning-foreground);
+  cursor: default;
+}
+
+.foam-note-link,
+.foam-attachment-link {
+  color: var(--vscode-textLink-foreground);
+}
+
+.foam-tag {
+  color: var(--vscode-editorLineNumber-foreground);
+}
+
+.foam-cyclic-link-warning {
+  border: 1px solid var(--vscode-editorWarning-foreground);
+  background-color: var(--vscode-editorError-background);
+  color: var(--vscode-editorError-foreground);
+  padding: 0.5em;
+}
+
+.foam-cyclic-link-warning__stack {
+  color: var(--vscode-editorWarning-foreground);
+}
+
+.foam-embed-not-supported-warning {
+  border: 1px solid var(--vscode-editorWarning-foreground);
+  background-color: var(--vscode-editorError-background);
+  color: var(--vscode-editorWarning-foreground);
+  padding: 0.5em;
+}
+
+.embed-container-note {
+  padding: 0.75em 1em;
+  margin: 1.5em 0;
+  border: 1px solid var(--vscode-widget-border);
+}
+
+.embed-container-note h1 {
+  font-size: calc(var(--markdown-font-size, 14px) * 1.4);
+}
+.embed-container-note h2 {
+  font-size: calc(var(--markdown-font-size, 14px) * 1.2);
+}
+.embed-container-note h3 {
+  font-size: calc(var(--markdown-font-size, 14px) * 1.1);
+}
+.embed-container-note h4,
+.embed-container-note h5,
+.embed-container-note h6 {
+  font-size: var(--markdown-font-size, 14px);
+}
+
+.embed-container-attachment {
+  padding: 0.25em;
+  margin: 1.5em 0;
+  text-align: center;
+  border: 1px solid var(--vscode-widget-border);
+}
+
+.foam-query-warning {
+  border-left: 3px solid var(--vscode-editorWarning-foreground);
+  color: var(--vscode-editorWarning-foreground);
+  padding: 0.25em 0.75em;
+  margin: 0.5em 0;
+  font-size: 0.9em;
+}
+
+.foam-query-warning p {
+  margin: 0.2em 0;
+}
+
+.foam-query-error {
+  border-left: 3px solid var(--vscode-editorError-foreground);
+  color: var(--vscode-editorError-foreground);
+  padding: 0.25em 0.75em;
+  margin: 0.5em 0;
+  font-size: 0.9em;
+}
+
+.foam-query-empty {
+  color: var(--vscode-descriptionForeground);
+  font-style: italic;
+}
+
+.foam-query-placeholder {
+  border: 1px dashed var(--vscode-editorLineNumber-foreground);
+  background-color: var(--vscode-textBlockQuote-background);
+  color: var(--vscode-foreground);
+  padding: 0.75em 1em;
+  margin: 1em 0;
+  opacity: 0.8;
+}
+
+.foam-query-placeholder pre {
+  background-color: var(--vscode-textPreformat-background);
+  padding: 0.4em 0.6em;
+  margin: 0.5em 0;
+}
+
+.embed-container-image {
+  margin: auto;
+  padding: 0.25em;
+  text-align: center;
+}
+
 </style>
             
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
@@ -24,7 +131,7 @@
 <style>
             body {
                 font-family: -apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif;
-                font-size: 14px;
+                font-size: 24px;
                 line-height: 1.6;
             }
         </style>
@@ -212,6 +319,7 @@ review oscillations</p>
 <li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 9</li>
 <li class="task-list-item enabled"><input class="task-list-item-checkbox" checked=""type="checkbox"> 10</li>
 <li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 11</li>
+<li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 12</li>
 <li class="task-list-item enabled"><input class="task-list-item-checkbox"type="checkbox"> 10.1257,14,15,16,17,18,19,20, 5.123456789,19,20</li>
 </ul>
 <h4 id="indian">indian</h4>
@@ -451,18 +559,18 @@ counting and prob</li>
 <p><a href="https://codeforces.com/problemset?order=BY_RATING_ASC&amp;tags=1600-">https://codeforces.com/problemset?order=BY_RATING_ASC&amp;tags=1600-</a>
 november amc; january usaco; february usaaao f=ma
 must do 8 cf a week, 130 problems
-10 problems 1600, 30 1700 oct, 30 1700 nov, 30 1800 dec, 30 1900 jan, 30 2000 feb
+10 problems 1600, 30 1700 oct, 30 1700 nov, 30 1800 dec, 30 1900-2000 jan, 30 2100-2200 feb
 final stages cannot prioritize either must lock both</p>
 <p>sept2 300 confusing 1
 [[<a href="http://september3.html">september3.md</a>]] aime intensive
-[[september4]] evan chen 1
-[[october1]] 200 puzzling
-[[october2]] number theory
+<a class="foam-note-link" title="september4" href="/september4.md" data-href="/september4.html">september4</a> evan chen 1
+<a class="foam-note-link" title="october1" href="/october1.md" data-href="/october1.html">october1</a> 200 puzzling
+<a class="foam-note-link" title="mont 1,2 review" href="/october2.md" data-href="/october2.html">mont 1,2 review</a> number theory
 oct3 Evan Chen 2
 oct4 amc and aime
 nov1 amc and aime and 300 confusing 1
 nov2 astro</p>
-<p>nov: 16/30; dec: 6/20, /20; jan: /30; feb: /30
+<p>nov: 16/30; dec: 16/20, 11/20, /15; jan: /30; feb: /30
 1- 300 creative 5,6,7,8
 2- 200 more puzzling 2,3,4,5
 3- 300 creative 9,10,11,12,13,14
@@ -499,6 +607,127 @@ jan4 astro4, paper4
 feb1 last one</p>
 
             
-            
+            <script async type="text/javascript">
+/* From extension foam.foam-vscode */
+/**
+ * Handles in-preview scroll-to-fragment for Foam block anchors.
+ *
+ * Block anchor elements have ids prefixed with '__' (e.g. id="__myblock").
+ *
+ * Two cases:
+ *
+ * 1. Same-document links ([[#^blockid]] → href="#__blockid"):
+ *    VS Code's click handler returns early for '#'-prefixed hrefs, relying on
+ *    browser-native hash navigation. In VS Code's webview this doesn't reliably
+ *    scroll to arbitrary elements (only headings work via the sync mechanism).
+ *    We intercept the click ourselves and call scrollIntoView directly.
+ *
+ * 2. Cross-document links ([[note#^blockid]] → href="/note.md#__blockid"):
+ *    VS Code opens the new note's preview. We stash the fragment in
+ *    sessionStorage before the navigation happens, and read it when the target
+ *    note's preview script runs (either on initial load or via the
+ *    vscode.markdown.updateContent event for in-place re-renders).
+ */
+
+const BLOCK_ANCHOR_PREFIX = '__';
+const FRAGMENT_STORAGE_KEY = 'foam-block-anchor-fragment';
+
+function scrollToBlockAnchor(fragment) {
+  if (!fragment || !fragment.startsWith(BLOCK_ANCHOR_PREFIX)) {
+    return false;
+  }
+  const el = document.getElementById(fragment);
+  if (el) {
+    el.scrollIntoView();
+    return true;
+  }
+  return false;
+}
+
+function getFragmentFromSettings() {
+  try {
+    const dataEl = document.getElementById('vscode-markdown-preview-data');
+    if (!dataEl) {
+      return null;
+    }
+    const settings = JSON.parse(dataEl.getAttribute('data-settings') ?? '{}');
+    const state = JSON.parse(dataEl.getAttribute('data-state') ?? '{}');
+    return settings.fragment ?? state.fragment ?? null;
+  } catch {
+    return null;
+  }
+}
+
+function getPendingFragment() {
+  try {
+    const f = sessionStorage.getItem(FRAGMENT_STORAGE_KEY);
+    if (f) {
+      sessionStorage.removeItem(FRAGMENT_STORAGE_KEY);
+    }
+    return f;
+  } catch {
+    return null;
+  }
+}
+
+function tryScrollFromContext() {
+  scrollToBlockAnchor(getFragmentFromSettings() ?? getPendingFragment());
+}
+
+// Case 1 & 2: intercept all block anchor link clicks (window capture phase runs
+// before VS Code's document-level handler).
+window.addEventListener(
+  'click',
+  e => {
+    const a = e.target.closest('a[href]');
+    if (!a) {
+      return;
+    }
+    const href = a.getAttribute('href');
+    if (!href) {
+      return;
+    }
+
+    const hashIndex = href.lastIndexOf('#');
+    if (hashIndex === -1) {
+      return;
+    }
+
+    const fragment = href.slice(hashIndex + 1); // fragment without '#'
+    if (!fragment.startsWith(BLOCK_ANCHOR_PREFIX)) {
+      return;
+    }
+
+    const pathPart = href.slice(0, hashIndex);
+
+    if (!pathPart) {
+      // Same-document link: scroll directly and suppress default navigation.
+      if (scrollToBlockAnchor(fragment)) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    } else {
+      // Cross-document link: stash the fragment so the target note's preview
+      // script can pick it up on load or on the updateContent event.
+      try {
+        sessionStorage.setItem(FRAGMENT_STORAGE_KEY, fragment);
+      } catch {
+        // sessionStorage unavailable — silently ignore.
+      }
+    }
+  },
+  true
+);
+
+// On (re)load: scroll to any pending block anchor fragment. markdown.previewScripts
+// execute after VS Code has appended the rendered content, so the element is in DOM.
+tryScrollFromContext();
+
+// Also handle in-place re-renders triggered by live editing or cross-document
+// navigation that reuses the same webview panel.
+window.addEventListener('vscode.markdown.updateContent', tryScrollFromContext);
+
+</script>
+
         </body>
         </html>

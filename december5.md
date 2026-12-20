@@ -1,0 +1,16 @@
+# papers
+- [ ] 1 kefa and dishes
+- [ ] 2 beautiful numbers
+- [ ] 3 colored rectangles
+- [ ] 4 count triangles
+- [ ] 5 money buys happiness
+- [ ] 6
+- [ ] 7
+- [ ] 8
+- [ ] 9
+- [ ] 10
+- [ ] 11
+- [ ] 12
+- [ ] 13
+- [ ] 14
+- [ ] 15

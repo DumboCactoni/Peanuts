@@ -289,7 +289,7 @@ exoplanets, population stars, do books?
 https://codeforces.com/problemset?order=BY_RATING_ASC&tags=1600-
 november amc; january usaco; february usaaao f=ma
 must do 8 cf a week, 130 problems
-10 problems 1600, 30 1700 oct, 30 1700 nov, 30 1800 dec, 30 1900 jan, 30 2000 feb
+10 problems 1600, 30 1700 oct, 30 1700 nov, 30 1800 dec, 30 1900-2000 jan, 30 2100-2200 feb
 final stages cannot prioritize either must lock both
 
 sept2 300 confusing 1
@@ -302,7 +302,7 @@ oct4 amc and aime
 nov1 amc and aime and 300 confusing 1
 nov2 astro 
 
-nov: 16/30; dec: 6/20, /20; jan: /30; feb: /30
+nov: 16/30; dec: 16/20, 11/20, /15; jan: /30; feb: /30
 1- 300 creative 5,6,7,8
 2- 200 more puzzling 2,3,4,5 
 3- 300 creative 9,10,11,12,13,14
