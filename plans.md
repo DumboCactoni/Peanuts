@@ -335,7 +335,7 @@ nov4 astro1, paper1
 
 dec1 physics2, physics6, paper2
 dec2 math, physics7, physics6
-dec3 physics8, astro4
+dec3 physics8
 
 dec4 astro2, astro3, paper2
 dec5 physics3, physics4, paper3

@@ -1,13 +1,13 @@
 # papers
-- [x] 1
-- [x] 2
-- [x] 3
-- [ ] 4 stoned game
-- [ ] 5 kefa and dishes
-- [ ] 6 beautiful numbers
-- [ ] 7 colored rectangles
-- [ ] 8 count triangles
-- [ ] 9 money buys happiness
+- [ ] 1 kefa and dishes
+- [ ] 2 beautiful numbers
+- [ ] 3 colored rectangles
+- [ ] 4 count triangles
+- [ ] 5 money buys happiness
+- [ ] 6
+- [ ] 7
+- [ ] 8
+- [ ] 9
 - [ ] 10
 - [ ] 11
 - [ ] 12
