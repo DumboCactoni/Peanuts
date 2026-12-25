@@ -5,10 +5,7 @@ complete usaaao till 2025
 complete salvati 8,9,10,11,12,13
 complete codeforces 3,4,5,6,7,8
 
-8 2023 1,2,3
-9 2024 1,2,3 mid
-10 cf colored rectangles and count triangles
-
+1 2023 2,3 2024 1,2,3
 
 
 # papers
@@ -35,8 +32,8 @@ complete codeforces 3,4,5,6,7,8
 - [x] 1
 - [x] 2
 - [x] 3
-- [ ] 1
-- [ ] 2
+- [x] 1
+- [x] 2
 - [ ] 3
 ## 2024
 - [ ] 1
